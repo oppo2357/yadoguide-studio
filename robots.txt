@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oppo2357.github.io/yadoguide-studio/sitemap.xml

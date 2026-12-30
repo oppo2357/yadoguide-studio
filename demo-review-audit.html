@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>外国語口コミ改善レポート デモ — YadoGuide Studio</title>
+  <meta name="description" content="英語・繁体字・韓国語の宿泊口コミを言語・課題テーマ別に分類し、原因・改善優先度・多言語返信文例をまとめたレポートの操作デモ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Shippori+Mincho:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="demo-review">
+  <a class="skip-link" href="#review-main">本文へ移動</a>
+
+  <header class="demo-bar no-print">
+    <div class="container demo-bar-inner">
+      <div class="demo-bar-left">
+        <a class="back-link" id="rev-back" href="./index.html">YadoGuide Studio へ戻る</a>
+        <div class="segmented" role="group" aria-label="レポート表示言語">
+          <button type="button" data-rev-lang="ja" aria-pressed="true">日本語</button>
+          <button type="button" data-rev-lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-small" id="rev-print-btn">レポートを印刷</button>
+    </div>
+  </header>
+
+  <main id="review-main" class="report-shell">
+    <p class="disclosure-note" id="rev-disclosure">掲載している物件と口コミは、説明用に作成した架空のものです。</p>
+
+    <section class="report-sheet">
+      <div>
+        <h1 id="rev-title">外国語口コミ改善レポート：あさぎり旅館（架空サンプル・全18室）</h1>
+        <p class="section-lead" id="rev-scope">分析対象：架空の外国語口コミ120件（7月〜12月）。実際の納品では、施設様からご提供いただいたエクスポートデータまたは利用規約上許可された公開情報の範囲のみで分析します（無断スクレイピングは行いません）。</p>
+      </div>
+
+      <div class="control-row no-print">
+        <span class="control-label" id="rev-filter-label">口コミ言語で絞り込む</span>
+        <div class="segmented" role="group" aria-label="口コミ言語フィルタ">
+          <button type="button" id="rev-filter-all" data-rev-filter="all" aria-pressed="true">すべて (120)</button>
+          <button type="button" data-rev-filter="en" aria-pressed="false">English (52)</button>
+          <button type="button" data-rev-filter="zh-TW" aria-pressed="false">繁體中文 (41)</button>
+          <button type="button" data-rev-filter="ko" aria-pressed="false">한국어 (27)</button>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-box">
+          <h2 id="rev-chart1-title">言語別の口コミ件数（全120件）</h2>
+          <svg id="chart-lang-breakdown" class="chart-svg" viewBox="0 0 360 166" role="img" aria-label="言語別の口コミ件数グラフ"></svg>
+        </div>
+
+        <div class="chart-box">
+          <h2 id="rev-chart2-title">月別の課題言及件数推移</h2>
+          <svg id="chart-monthly-trend" class="chart-svg" viewBox="0 0 360 166" role="img" aria-label="月別の課題言及件数折れ線グラフ"></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="report-sheet">
+      <div class="table-head-bar">
+        <div>
+          <h2 id="rev-table-title">改善優先度トップ5の課題テーマ</h2>
+          <p class="section-lead" id="rev-table-lead">各行をクリックすると、発生原因・改善アクション・架空サンプル抜粋が開きます。</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-small no-print" id="rev-expand-all-btn" aria-pressed="false">すべて展開</button>
+      </div>
+
+      <div class="table-scroll">
+        <table class="theme-table">
+          <thead>
+            <tr>
+              <th scope="col" id="rev-th-theme">課題テーマ</th>
+              <th scope="col" id="rev-th-count">言及件数</th>
+              <th scope="col" id="rev-th-priority">改善優先度</th>
+              <th scope="col" id="rev-th-action">詳細</th>
+            </tr>
+          </thead>
+          <tbody id="review-theme-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="report-sheet">
+      <h2 id="rev-reply-title">そのまま使える丁寧な多言語返信テンプレート</h2>
+      <div class="reply-list" id="review-replies-list"></div>
+    </section>
+  </main>
+
+  <script src="./studio.js"></script>
+</body>
+</html>

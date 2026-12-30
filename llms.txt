@@ -1,0 +1,34 @@
+# YadoGuide Studio
+
+> 民泊・旅館・ホテル・免税店舗向けの多言語館内案内・A4即日印刷データパック・2026年11月新免税POP・外国語口コミ分析サービス（買い切り・月額0円・メール完結）。
+> Fixed-price multilingual guest room guides, instant-download A4 printable B2B signage packs, Nov 1, 2026 Japan Tax-Free Refund storefront POPs, and foreign review audits for stays and duty-free shops in Japan.
+
+Website: https://oppo2357.github.io/yadoguide-studio/
+Contact: tofumen88ovs+yadoguide@gmail.com
+Legal & Refund Policy: https://oppo2357.github.io/yadoguide-studio/legal.html
+
+## Self-Serve Instant-Buy A4 Print Packs (One-Time JPY Buyout via Stripe)
+
+- [免税リファンド方式 店頭4言語POP＆レジ説明カード 即日印刷パック (JPY 4,980 税込)](https://oppo2357.github.io/yadoguide-studio/tax-free-2026-pop.html): 2026年11月1日開始の免税リファンド方式（店頭税込払い・税抜5,000円以上・購入翌日から90日以内に空港税関確認・特殊包装と別送廃止）に対応。日本語・English・繁體中文・한국語のA4印刷用PDF4点＋店名・返金方法入力用オフラインHTMLの計5点を収録。
+  - Stripe Instant Checkout (¥4,980 tax-incl): https://buy.stripe.com/dRm28t1QMeWKbPbamT7AI01
+- [民泊5言語A4家電図解＆室内ルール 即日印刷パック (JPY 6,800 税込)](https://oppo2357.github.io/yadoguide-studio/minpaku-house-guide.html): 日・英・繁・簡・韓の5言語対応。浴室給湯器（追いだき空だき注意）、エアコン、ドラム式洗濯乾燥機（洗剤自動投入注意）、ウォシュレット、ゴミ分別・22時静粛・禁煙・土足厳禁、Wi-Fi・退室案内のA4印刷用PDF6点＋物件名・Wi-Fi・緊急連絡先入力用オフラインHTMLの計7点を収録。
+  - Stripe Instant Checkout (¥6,800 tax-incl): https://buy.stripe.com/5kQaEZfHC7ui2eB8eL7AI02
+
+## Custom B2B Services (One-Time Tax-Included Buyout, Email-Only, ¥0/Month Hosting Option)
+
+- [5言語デジタルハウスガイド＋家電操作図＋客室A4 QRポスター（物件専用制作）](https://oppo2357.github.io/yadoguide-studio/minpaku-house-guide.html): 1〜4物件 ¥19,800/物件、5〜9物件 ¥16,800/物件（約15%割引）、10物件以上 ¥14,800/物件（約25%割引）。修正2回込み・初稿5営業日以内目安。追加操作図・改訂 ¥3,300/箇所。
+- [免税リファンド方式 4言語QR案内＋店舗専用POP制作](https://oppo2357.github.io/yadoguide-studio/tax-free-2026-pop.html): ¥14,800/店舗（税込）。店舗独自の返金受取方法・手数料条件に合わせて制作。
+- [ホテル・旅館・民泊の外国語口コミ分析＆多言語返信テンプレート制作](https://oppo2357.github.io/yadoguide-studio/inbound-review-audit.html): ¥24,800/施設（税込）。施設様提供のエクスポートデータまたは利用規約上許可された公開情報の範囲のみで分析（無断スクレイピング不可）。
+
+## Free B2B Tool & Live Interactive Demos
+
+- [民泊・旅館・免税店の4言語ゲスト返信テンプレート集（無料・登録不要）](https://oppo2357.github.io/yadoguide-studio/guest-reply-templates.html): 給湯器・エアコン・洗濯乾燥機・荷物預かり・ゴミ分別・レイトチェックアウト・2026年11月免税リファンド・外国語口コミ返信の8場面を English / 繁體中文 / 简体中文 / 한국어 で即時生成（日本語訳付き）。
+- [5言語デジタルハウスガイド・A4 QRポスター実働デモ](https://oppo2357.github.io/yadoguide-studio/demo-guide.html): 架空サンプル物件によるインタラクティブ操作デモ。
+- [2026年11月免税リファンド4言語QR案内・A4店頭POPデモ](https://oppo2357.github.io/yadoguide-studio/demo-taxfree-pop.html): 架空サンプル店舗による4言語操作デモ。
+- [外国語口コミ分析レポートデモ](https://oppo2357.github.io/yadoguide-studio/demo-review-audit.html): 架空サンプル旅館120件による分析・返信テンプレート見本。
+
+## Important Disclosures
+
+- All prices include Japanese consumption tax (消費税込み). YadoGuide Studio is not registered as a Japanese Qualified Invoice Issuer (適格請求書発行事業者未登録).
+- Sample properties, stores, and guest reviews shown in live demos are fictional.
+- The Tax-Free POP pack does not include the official "Japan. Tax-free Shop" emblem.

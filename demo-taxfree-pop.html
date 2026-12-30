@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年11月免税リファンド方式 4言語QR案内・A4店頭POP デモ — YadoGuide Studio</title>
+  <meta name="description" content="2026年11月1日開始の免税リファンド方式を日・英・繁・韓の4言語で案内するQRページと印刷用A4レジ横POPの操作デモ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Shippori+Mincho:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="demo-taxfree">
+  <a class="skip-link" href="#taxfree-main">本文へ移動</a>
+
+  <header class="demo-bar no-print">
+    <div class="container demo-bar-inner">
+      <div class="demo-bar-left">
+        <a class="back-link" id="tf-back-link" href="./index.html">YadoGuide Studio へ戻る</a>
+        <div class="segmented" role="group" aria-label="表示言語切替">
+          <button type="button" data-tf-lang="ja" aria-pressed="true">日本語</button>
+          <button type="button" data-tf-lang="en" aria-pressed="false">English</button>
+          <button type="button" data-tf-lang="zh-TW" aria-pressed="false">繁體中文</button>
+          <button type="button" data-tf-lang="ko" aria-pressed="false">한국어</button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-small" id="toggle-pop-btn">A4店頭POP印刷プレビュー</button>
+    </div>
+  </header>
+
+  <main id="taxfree-main">
+    <!-- 4-Language Mobile / Tablet Storefront QR Guide View -->
+    <div id="taxfree-guide-view" class="guide-shell">
+      <p class="disclosure-note" id="tf-disclosure">掲載している物件と口コミは、説明用に作成した架空のものです。（本ページの店舗名「鴨川クラフト京都」も架空のサンプルです）</p>
+
+      <section class="guide-card">
+        <p class="meta-cell-label" id="tf-store-name">鴨川クラフト京都（架空サンプル店舗）</p>
+        <h1 id="tf-title">2026年11月開始：免税手続き（リファンド方式）のご案内</h1>
+        <p id="tf-lead">2026年11月1日より、日本の免税制度は「店頭では税込価格でお支払いいただき、出国時の税関確認後に返金する方式」に変わりました。</p>
+      </section>
+
+      <section class="guide-card" aria-labelledby="tf-steps-title">
+        <h2 id="tf-steps-title">お買い上げから返金までの4ステップ</h2>
+        <ol class="step-list" id="tf-steps-list"></ol>
+      </section>
+
+      <section class="guide-card" aria-labelledby="tf-changes-title">
+        <h2 id="tf-changes-title">2026年11月1日からの主な変更点</h2>
+        <div class="table-scroll">
+          <table class="rule-change-table">
+            <tbody id="tf-changes-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="guide-card" aria-labelledby="tf-qa-title">
+        <h2 id="tf-qa-title">レジでよくあるご質問</h2>
+        <div class="qa-list" id="tf-qa-list"></div>
+      </section>
+    </div>
+
+    <!-- Printable A4 Counter POP View -->
+    <div id="taxfree-pop-view" class="a4-workspace is-hidden">
+      <div class="a4-toolbar no-print">
+        <button type="button" class="btn btn-primary btn-small" id="tf-print-pop-btn">A4店頭POPを印刷する</button>
+      </div>
+
+      <article class="a4-sheet" aria-label="レジ横掲示用A4免税リファンドPOP">
+        <header class="a4-head">
+          <div class="a4-room-meta">
+            <span lang="ja">鴨川クラフト京都（架空サンプル店舗）</span>
+            <span lang="en">Kamo Craft Kyoto (Fictional Sample)</span>
+          </div>
+          <h1 class="a4-title">Japan Tax-Free Refund Notice (From Nov 1, 2026)</h1>
+          <div class="a4-multilang-sub">
+            <span lang="ja">免税手続き（リファンド方式）のご案内</span>
+            <span lang="zh-Hant">日本免稅退稅說明</span>
+            <span lang="ko">일본 면세 사후 환급 안내</span>
+          </div>
+        </header>
+
+        <section class="a4-block">
+          <h2 class="a4-block-title"><span>1. Pay Full Tax-Included Price Here</span><span>レジでは税込価格でお支払いください</span></h2>
+          <p lang="en"><strong>EN:</strong> Pay the tax-included price at this register. Show your physical passport to register your refund method (¥5,000+ before tax per day).</p>
+          <p lang="ja"><strong>JA:</strong> レジでは税込価格でお支払いいただき、パスポート原本で返金先を登録します（当日・同店で税抜5,000円以上）。</p>
+          <p lang="zh-Hant"><strong>繁:</strong> 結帳時請先支付含稅全額並出示護照正本登錄退稅方式（同店當日未稅滿 5,000 日圓以上）。</p>
+          <p lang="ko"><strong>한:</strong> 계산대에서는 세금 포함 금액을 결제하고 여권 원본으로 환급 수단을 등록합니다(당일 세전 5,000엔 이상).</p>
+        </section>
+
+        <section class="a4-block">
+          <h2 class="a4-block-title"><span>2. Verify at Airport Customs Within 90 Days</span><span>90日以内に空港税関で確認</span></h2>
+          <p lang="en"><strong>EN:</strong> Depart within 90 days from the day after purchase. Confirm carry-out at the airport or seaport customs kiosk (or eligible Visit Japan Web). Refund is issued after customs confirmation.</p>
+          <p lang="ja"><strong>JA:</strong> 購入翌日から90日以内に出国し、空港・港の税関端末（または対象Visit Japan Web）で持ち出し確認を受けると返金されます。</p>
+          <p lang="zh-Hant"><strong>繁:</strong> 購買隔日起 90 天內離境，於機場海關機台完成確認後退稅。</p>
+          <p lang="ko"><strong>한:</strong> 구매 다음 날부터 90일 이내 출국 시 공항 세관 단말기 확인 완료 후 환급됩니다.</p>
+        </section>
+
+        <section class="a4-qr-hero">
+          <div class="a4-qr-box">
+            <div id="taxfree-pop-qr-slot"></div>
+            <div class="poster-mini-qr-note">QR配置見本（納品時に公開URLのQRを配置）</div>
+            <div class="poster-mini-qr-note">QR placement preview</div>
+          </div>
+          <div class="a4-block">
+            <h2 class="a4-block-title"><span>Rule Updates Since Nov 1, 2026</span><span>制度変更の要点（4言語）</span></h2>
+            <div class="a4-rule-langs">
+              <strong>Sealed plastic bags abolished（特殊包装廃止）</strong>
+              <span lang="en">EN: No sealed bag needed, but do not consume/dispose in Japan; carry out at departure.</span>
+              <span lang="ja">JA: 特殊包装は廃止されましたが、出国時に日本国外へ持ち出す必要があります。</span>
+              <span lang="zh-Hant">繁: 特殊防拆密封袋已取消，但不可於日本境內消費或棄置，須親自攜帶出境。</span>
+              <span lang="ko">한: 특수 밀봉 봉투는 폐지되었으나 일본 내 소비・폐기 불가, 출국 시 직접 반출 필요.</span>
+            </div>
+            <div class="a4-rule-langs">
+              <strong>¥500,000 cap &amp; category split abolished（50万円上限・区分廃止）</strong>
+              <span lang="en">EN: General goods and consumables combine toward ¥5,000 before tax (no ¥500k cap).</span>
+              <span lang="ja">JA: 一般物品と消耗品の区分・1日50万円上限は廃止され、合算税抜5,000円以上が対象です。</span>
+              <span lang="zh-Hant">繁: 一般物品與消耗品區分及單日 50 萬日圓上限皆已取消，合併未稅滿 5,000 日圓適用。</span>
+              <span lang="ko">한: 일반 물품・소모품 구분 및 1일 50만 엔 상한 폐지, 합산 세전 5,000엔 이상 적용.</span>
+            </div>
+            <div class="a4-rule-langs">
+              <strong>Separate postal shipping ended Mar 31, 2025（別送は2025年3月末で廃止済み）</strong>
+              <span lang="en">EN: Self-arranged postal/courier shipping is abolished; carry items out in person.</span>
+              <span lang="ja">JA: 購入者様自身による別送（郵便・宅配便）は廃止。ご自身で携帯して出国してください。</span>
+              <span lang="zh-Hant">繁: 旅客自行郵寄海外（別送）已取消，須由本人親自攜帶商品出境。</span>
+              <span lang="ko">한: 구매자 본인의 별도 우편・택배 발송(별송) 폐지, 반드시 본인이 휴대 출국해야 합니다.</span>
+            </div>
+          </div>
+        </section>
+
+        <footer class="a4-foot">
+          <span>掲載している物件と口コミは、説明用に作成した架空のものです。</span>
+          <span>YadoGuide Studio A4 Counter POP Sample (Nov 1, 2026 Refund System)</span>
+        </footer>
+      </article>
+    </div>
+  </main>
+
+  <script src="./appliances.js"></script>
+  <script src="./studio.js"></script>
+</body>
+</html>

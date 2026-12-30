@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5言語デジタルハウスガイド・A4 QRポスター デモ — YadoGuide Studio</title>
+  <meta name="description" content="民泊・旅館向け5言語デジタルハウスガイド、SVG設備操作解説、客室掲示用A4 QRポスター印刷プレビューの操作デモ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Shippori+Mincho:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="demo-guide">
+  <a class="skip-link" href="#guide-main">本文へ移動</a>
+
+  <header class="demo-bar no-print">
+    <div class="container demo-bar-inner">
+      <div class="demo-bar-left">
+        <a class="back-link" id="guide-back-link" href="./index.html">YadoGuide Studio へ戻る</a>
+        <div class="segmented" role="group" aria-label="表示言語切替">
+          <button type="button" data-guide-lang="ja" aria-pressed="true">日本語</button>
+          <button type="button" data-guide-lang="en" aria-pressed="false">English</button>
+          <button type="button" data-guide-lang="zh-TW" aria-pressed="false">繁體中文</button>
+          <button type="button" data-guide-lang="zh-CN" aria-pressed="false">简体中文</button>
+          <button type="button" data-guide-lang="ko" aria-pressed="false">한국어</button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-small" id="toggle-poster-btn">A4ポスター印刷プレビュー</button>
+    </div>
+  </header>
+
+  <main id="guide-main">
+    <!-- Mobile Digital House Guide View -->
+    <div id="guide-view" class="guide-shell">
+      <p class="disclosure-note" id="guide-disclosure">掲載している物件と口コミは、説明用に作成した架空のものです。</p>
+
+      <section class="guide-card">
+        <div>
+          <h1 id="guide-room-title">鴨川ステイ京都 302号室（架空サンプル物件）</h1>
+          <p class="section-lead" id="guide-room-addr">京都市東山区サンプル町 1-2-3 302号室</p>
+        </div>
+
+        <div class="guide-meta-grid">
+          <div>
+            <div class="meta-cell-label" id="guide-checkin-label">チェックイン</div>
+            <div class="meta-cell-value tabular">15:00</div>
+          </div>
+          <div>
+            <div class="meta-cell-label" id="guide-checkout-label">チェックアウト</div>
+            <div class="meta-cell-value tabular">10:00</div>
+          </div>
+          <div>
+            <div class="meta-cell-label" id="guide-capacity-label">定員・室内ルール</div>
+            <div class="meta-cell-value" id="guide-capacity-val">最大4名・全室禁煙・土足厳禁</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Wi-Fi One-Tap Copy -->
+      <section class="guide-card" aria-labelledby="guide-wifi-title">
+        <h2 id="guide-wifi-title">Wi-Fi 接続情報</h2>
+        <div class="wifi-row">
+          <div class="wifi-pairs">
+            <div>
+              <div class="meta-cell-label" id="guide-wifi-net-label">ネットワーク名（SSID）</div>
+              <div class="meta-cell-value mono">KamoStay-302-5G</div>
+            </div>
+            <div>
+              <div class="meta-cell-label" id="guide-wifi-pass-label">パスワード</div>
+              <div class="meta-cell-value mono">kyoto302stay</div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-secondary btn-small" id="guide-wifi-copy-btn">パスワードをコピー</button>
+        </div>
+      </section>
+
+      <!-- Interactive SVG Appliance Decoder -->
+      <section class="guide-card" aria-labelledby="guide-app-title">
+        <div>
+          <h2 id="guide-app-title">客室設備の操作ガイド（ボタンをタップ）</h2>
+          <p class="section-lead" id="guide-app-lead">日本語のパネル表記そのままの図から、押したいボタンを選んで確認できます。</p>
+        </div>
+
+        <div class="segmented" role="group" aria-label="設備の種類を選ぶ">
+          <button type="button" data-guide-app="bath" aria-pressed="true">給湯器・お風呂パネル</button>
+          <button type="button" data-guide-app="ac" aria-pressed="false">エアコンリモコン</button>
+          <button type="button" data-guide-app="washer" aria-pressed="false">ドラム式洗濯乾燥機</button>
+          <button type="button" data-guide-app="washlet" aria-pressed="false">温水洗浄便座</button>
+        </div>
+
+        <div id="guide-appliance-slot"></div>
+      </section>
+
+      <!-- Visual Trash Sorting Guide -->
+      <section class="guide-card" aria-labelledby="guide-trash-title">
+        <div>
+          <h2 id="guide-trash-title">ゴミの分別ルール</h2>
+          <p class="section-lead" id="guide-trash-lead">キッチン下の分別箱に分けて入れてください。共用廊下には出さないでください。</p>
+        </div>
+
+        <div class="trash-grid">
+          <div class="trash-item">
+            <svg class="trash-icon" viewBox="0 0 44 44" aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" rx="2" fill="#FFFFFF" stroke="#8C877D" stroke-width="1.5" />
+              <path d="M14 16h16l-1.5 18h-13L14 16z" fill="none" stroke="#151514" stroke-width="1.5" />
+              <line x1="12" y1="13" x2="32" y2="13" stroke="#151514" stroke-width="1.5" />
+              <line x1="19" y1="10" x2="25" y2="10" stroke="#151514" stroke-width="1.5" />
+            </svg>
+            <div>
+              <strong id="trash-title-0">燃えるゴミ</strong>
+              <p id="trash-desc-0">生ゴミ・紙くず・割り箸・ティッシュ類</p>
+            </div>
+          </div>
+
+          <div class="trash-item">
+            <svg class="trash-icon" viewBox="0 0 44 44" aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" rx="2" fill="#FFFFFF" stroke="#8C877D" stroke-width="1.5" />
+              <rect x="11" y="13" width="22" height="18" fill="none" stroke="#151514" stroke-width="1.5" />
+              <text x="22" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#151514" font-family="BIZ UDPGothic, sans-serif">プラ</text>
+            </svg>
+            <div>
+              <strong id="trash-title-1">プラスチック容器</strong>
+              <p id="trash-desc-1">食品トレイ・コンビニ袋・お菓子袋（軽くすすぐ）</p>
+            </div>
+          </div>
+
+          <div class="trash-item">
+            <svg class="trash-icon" viewBox="0 0 44 44" aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" rx="2" fill="#FFFFFF" stroke="#8C877D" stroke-width="1.5" />
+              <rect x="14" y="16" width="8" height="17" rx="2" fill="none" stroke="#151514" stroke-width="1.5" />
+              <rect x="16" y="11" width="4" height="5" fill="none" stroke="#151514" stroke-width="1.5" />
+              <rect x="25" y="18" width="7" height="15" rx="1" fill="none" stroke="#151514" stroke-width="1.5" />
+            </svg>
+            <div>
+              <strong id="trash-title-2">ペットボトル・缶</strong>
+              <p id="trash-desc-2">中身を空にして軽くすすぐ。キャップは別</p>
+            </div>
+          </div>
+
+          <div class="trash-item">
+            <svg class="trash-icon" viewBox="0 0 44 44" aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" rx="2" fill="#FFFFFF" stroke="#8C877D" stroke-width="1.5" />
+              <rect x="11" y="15" width="22" height="16" fill="none" stroke="#151514" stroke-width="1.5" />
+              <line x1="11" y1="21" x2="33" y2="21" stroke="#151514" stroke-width="1.5" />
+              <line x1="22" y1="15" x2="22" y2="21" stroke="#151514" stroke-width="1.5" />
+            </svg>
+            <div>
+              <strong id="trash-title-3">ビン・段ボール</strong>
+              <p id="trash-desc-3">ガラス瓶は洗ってカゴへ。段ボールは畳んで横へ</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Check-out Checklist -->
+      <section class="guide-card" aria-labelledby="guide-checkout-title">
+        <h2 id="guide-checkout-title">チェックアウト前の確認リスト（10:00まで）</h2>
+        <ul class="checklist">
+          <li><label><input type="checkbox"><span id="check-text-0">エアコン・照明・給湯器パネルの電源を切りましたか</span></label></li>
+          <li><label><input type="checkbox"><span id="check-text-1">すべての窓を施錠しましたか</span></label></li>
+          <li><label><input type="checkbox"><span id="check-text-2">パスポート・充電器・冷蔵庫の忘れ物はありませんか</span></label></li>
+          <li><label><input type="checkbox"><span id="check-text-3">鍵を玄関キーボックスへ戻し、ダイヤルを「0000」に回しましたか</span></label></li>
+        </ul>
+      </section>
+
+      <!-- Emergency Numbers -->
+      <section class="guide-card" aria-labelledby="guide-emergency-title">
+        <h2 id="guide-emergency-title">緊急連絡先・サポート</h2>
+        <div class="table-scroll">
+          <table class="emergency-table">
+            <tbody id="guide-emergency-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- Printable A4 QR Room Poster View -->
+    <div id="poster-view" class="a4-workspace is-hidden">
+      <div class="a4-toolbar no-print">
+        <button type="button" class="btn btn-primary btn-small" id="poster-print-btn">A4ポスターを印刷する</button>
+      </div>
+
+      <article class="a4-sheet" aria-label="印刷用A4客室QRポスター">
+        <header class="a4-head">
+          <div class="a4-room-meta">
+            <span>Kamo River Stay Kyoto, Room 302</span>
+            <span>鴨川ステイ京都 302号室（架空サンプル）</span>
+          </div>
+          <h1 class="a4-title">House Guide &amp; Room Appliance Controls</h1>
+          <div class="a4-multilang-sub">
+            <span lang="ja">客室ガイド・設備操作案内</span>
+            <span lang="zh-Hant">房內設備指南</span>
+            <span lang="zh-Hans">房内设备指南</span>
+            <span lang="ko">객실 및 가전 안내</span>
+          </div>
+        </header>
+
+        <section class="a4-qr-hero">
+          <div class="a4-qr-box">
+            <div id="a4-poster-qr-slot"></div>
+            <div class="poster-mini-qr-note">QR配置見本（納品時に公開URLのQRを配置）</div>
+            <div class="poster-mini-qr-note">QR placement preview</div>
+          </div>
+          <ul class="a4-scan-list">
+            <li lang="ja"><strong>日本語：</strong>スマホのカメラで読み取ると、給湯器・エアコン・洗濯乾燥機・ゴミ分別の案内が開きます。</li>
+            <li lang="en"><strong>English:</strong> Scan with your camera for AC, bath heater, washer-dryer, Washlet, and trash guides.</li>
+            <li lang="zh-Hant"><strong>繁體中文：</strong>請以手機相機掃描，查看熱水器、冷暖氣、洗衣機與垃圾分類圖解。</li>
+            <li lang="zh-Hans"><strong>简体中文：</strong>请用手机相机扫描，查看热水器、空调、洗衣机及垃圾分类说明。</li>
+            <li lang="ko"><strong>한국어:</strong> 스마트폰 카메라로 스캔하면 보일러・에어컨・세탁기・분리수거 안내가 열립니다.</li>
+          </ul>
+        </section>
+
+        <section class="a4-two-col">
+          <div class="a4-block">
+            <h2 class="a4-block-title"><span>Wi-Fi</span><span>チェックアウト</span></h2>
+            <p><strong>Network (SSID):</strong> <span class="mono">KamoStay-302-5G</span></p>
+            <p><strong>Password:</strong> <span class="mono">kyoto302stay</span></p>
+            <p><strong>Check-out:</strong> <span class="tabular">10:00</span> (Reset lockbox dial to <span class="mono">0000</span>)</p>
+          </div>
+
+          <div class="a4-block">
+            <h2 class="a4-block-title"><span>Important Room Rules</span><span>客室ルール</span></h2>
+            <div class="a4-rule-langs">
+              <strong>1. Shoes off indoors &amp; non-smoking</strong>
+              <span lang="ja">室内は土足厳禁・全室禁煙・静粛時間 22:00〜8:00</span>
+              <span lang="zh-Hant">室內脫鞋、全室禁菸、安靜時段 22:00〜08:00</span>
+              <span lang="zh-Hans">室内脱鞋、全室禁烟、安静时段 22:00〜08:00</span>
+              <span lang="ko">실내 신발 금지, 전 객실 금연, 정숙 시간 22:00~08:00</span>
+            </div>
+            <div class="a4-rule-langs">
+              <strong>2. Bath panel 「追いだき」 hazard notice</strong>
+              <span lang="en">Never press 「追いだき」 (Reheat) with an empty bathtub.</span>
+              <span lang="ja">浴槽が空のまま「追いだき」を押さないでください。</span>
+              <span lang="zh-Hant">浴缸無水時絕對不可按「追いだき」（重新加熱）。</span>
+              <span lang="zh-Hans">浴缸无水时绝对不可按「追いだき」（重新加热）。</span>
+              <span lang="ko">욕조가 비어 있을 때 「追いだき」(재가열) 버튼을 절대 누르지 마세요.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="a4-block">
+          <h2 class="a4-block-title"><span>Emergency Contacts</span><span>緊急連絡先</span></h2>
+          <div class="a4-two-col">
+            <div>
+              <p><strong>Police（警察）：</strong><span class="mono">110</span></p>
+              <p><strong>Ambulance &amp; Fire（救急・消防）：</strong><span class="mono">119</span></p>
+            </div>
+            <div>
+              <p><strong>Japan Visitor Hotline (JNTO 24h):</strong> <span class="mono">050-3816-2787</span></p>
+              <p><strong>Sample Host Support:</strong> <span class="mono">support-sample@yadoguide-studio.example</span></p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="a4-foot">
+          <span>掲載している物件と口コミは、説明用に作成した架空のものです。</span>
+          <span>YadoGuide Studio A4 Print Layout Sample</span>
+        </footer>
+      </article>
+    </div>
+  </main>
+
+  <script src="./appliances.js"></script>
+  <script src="./studio.js"></script>
+</body>
+</html>
